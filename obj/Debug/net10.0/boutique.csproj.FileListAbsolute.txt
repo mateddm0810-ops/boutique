@@ -1,0 +1,14 @@
+C:\workspace\boutique\obj\Debug\net10.0\boutique.GeneratedMSBuildEditorConfig.editorconfig
+C:\workspace\boutique\obj\Debug\net10.0\boutique.AssemblyInfoInputs.cache
+C:\workspace\boutique\obj\Debug\net10.0\boutique.AssemblyInfo.cs
+C:\workspace\boutique\obj\Debug\net10.0\boutique.csproj.CoreCompileInputs.cache
+C:\workspace\boutique\bin\Debug\net10.0\boutique.exe
+C:\workspace\boutique\bin\Debug\net10.0\boutique.deps.json
+C:\workspace\boutique\bin\Debug\net10.0\boutique.runtimeconfig.json
+C:\workspace\boutique\bin\Debug\net10.0\boutique.dll
+C:\workspace\boutique\bin\Debug\net10.0\boutique.pdb
+C:\workspace\boutique\obj\Debug\net10.0\boutique.dll
+C:\workspace\boutique\obj\Debug\net10.0\refint\boutique.dll
+C:\workspace\boutique\obj\Debug\net10.0\boutique.pdb
+C:\workspace\boutique\obj\Debug\net10.0\boutique.genruntimeconfig.cache
+C:\workspace\boutique\obj\Debug\net10.0\ref\boutique.dll
